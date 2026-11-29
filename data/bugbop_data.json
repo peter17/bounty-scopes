@@ -137,7 +137,15 @@
           "type": "web-application"
         },
         {
-          "target": "kurodyne.supabase.co: Kurodyne's access policies, database functions, Edge Functions, Auth configuration, and Storage rules",
+          "target": "gyltbaeuaqxhmcyevlbc.supabase.co",
+          "type": "web-application"
+        },
+        {
+          "target": "gyltbaeuaqxhmcyevlbc.storage.supabase.co",
+          "type": "web-application"
+        },
+        {
+          "target": "kurodyne.supabase.co, gyltbaeuaqxhmcyevlbc.supabase.co, and gyltbaeuaqxhmcyevlbc.storage.supabase.co: Kurodyne's Supabase project at each of its hostnames, with its access policies, database functions, Edge Functions, Auth configuration, and Storage rules",
           "type": "other"
         }
       ],
