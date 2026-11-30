@@ -422,15 +422,7 @@
       ],
       "out_of_scope": [
         {
-          "target": "Any services hosted by third parties, unless they impact the security of our primary assets",
-          "type": "other"
-        },
-        {
-          "target": "Denial of Service (DoS) attacks",
-          "type": "other"
-        },
-        {
-          "target": "Social engineering attacks",
+          "target": "Third-party services, unless they affect bugbop.com.",
           "type": "other"
         }
       ]
