@@ -2780,6 +2780,24 @@
     }
   },
   {
+    "id": "corda-smart-contracts",
+    "name": "Corda Smart Contracts",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": 0,
+    "max_bounty": 20000,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://github.com/hackenproof-public/corda-protocol-mvp",
+          "type": "smart-contract"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "core",
     "name": "Core",
     "public": true,
