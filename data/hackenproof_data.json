@@ -1945,7 +1945,7 @@
     "targets": {
       "in_scope": [
         {
-          "target": "https://github.com/hackenproof-public/bluefin-spot-contracts",
+          "target": "https://github.com/fireflyprotocol/bluefin-spot-contracts-public",
           "type": "smart-contract"
         }
       ],
