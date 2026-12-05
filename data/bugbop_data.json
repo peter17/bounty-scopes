@@ -151,6 +151,10 @@
       ],
       "out_of_scope": [
         {
+          "target": "www.kurodyne.com and kurodyne-d4tc3.ondigitalocean.app: Redirect-only hosts that forward to kurodyne.com, except a bypass that reaches the application or bypasses edge controls",
+          "type": "other"
+        },
+        {
           "target": "status.kurodyne.com, bounce.kurodyne.com, cf-bounce.kurodyne.com, and merch.kurodyne.com with its subdomains, except subdomain takeover through Kurodyne's DNS records",
           "type": "other"
         },
