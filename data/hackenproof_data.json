@@ -6714,7 +6714,7 @@
     "disabled": false,
     "managed": null,
     "min_bounty": 0,
-    "max_bounty": 3000,
+    "max_bounty": 1000,
     "targets": {
       "in_scope": [
         {
@@ -6794,11 +6794,11 @@
     "targets": {
       "in_scope": [
         {
-          "target": "SnapMidas",
+          "target": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapMidas.sol",
           "type": "smart-contract"
         },
         {
-          "target": "SnapOpenEden",
+          "target": "https://github.com/redstone-finance/redstone-public-contracts/blob/f06cfcc33bc2b8ff023d31c8e7e6f93aaa046e24/packages/redstone-oev/snap/SnapOpenEden.sol",
           "type": "smart-contract"
         },
         {
