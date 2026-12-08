@@ -8604,42 +8604,6 @@
     }
   },
   {
-    "id": "uacatsdivision-smart-contracts",
-    "name": "UACatsDivision Smart Contracts",
-    "public": true,
-    "disabled": false,
-    "managed": null,
-    "min_bounty": 0,
-    "max_bounty": 0,
-    "targets": {
-      "in_scope": [
-        {
-          "target": "https://etherscan.io/address/0xb95712ac7fbf54ab3fd10c86fd1e9463c8461bf5",
-          "type": "smart-contract"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "id": "uacatsdivision-web",
-    "name": "UACatsDivision Web",
-    "public": true,
-    "disabled": false,
-    "managed": null,
-    "min_bounty": 0,
-    "max_bounty": 0,
-    "targets": {
-      "in_scope": [
-        {
-          "target": "https://uacatsdivision.com/",
-          "type": "web-application"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "ult-trade-stocks-and-crypto",
     "name": "Ult: Trade Stocks & Crypto",
     "public": true,
