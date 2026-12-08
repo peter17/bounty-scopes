@@ -206,6 +206,24 @@
     }
   },
   {
+    "id": "69b2fd6f-1308-41e7-994e-274263bb373d",
+    "name": "Unify Bug Bounty",
+    "public": false,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": 0,
+    "max_bounty": 250,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://app.unifygtm.com/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "6cd18c88-7066-431b-a595-0d9ec9c94bf4",
     "name": "NowSecure Bug Bounty",
     "public": true,
