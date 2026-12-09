@@ -8218,6 +8218,41 @@
     }
   },
   {
+    "id": "ticko-testnet-web",
+    "name": "Ticko Testnet Web",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": 0,
+    "max_bounty": 200000,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://testnet.ticko.xyz",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Ticko Mainnet (Beta): app.ticko.xyz, api.ticko.xyz, ws.ticko.xyz, unit-api.ticko.xyz",
+          "type": "web-application"
+        },
+        {
+          "target": "Any other Ticko environment not listed in scope",
+          "type": "web-application"
+        },
+        {
+          "target": "Mobile apps, nodes, and smart contracts",
+          "type": "web-application"
+        },
+        {
+          "target": "Third-party services (wallet and login providers, RPC providers, analytics)",
+          "type": "web-application"
+        }
+      ]
+    }
+  },
+  {
     "id": "tidex-exchange",
     "name": "Tidex Exchange",
     "public": true,
