@@ -3,7 +3,7 @@
     "id": "abacus-research",
     "name": "Abacus Research",
     "public": true,
-    "disabled": false,
+    "disabled": true,
     "managed": null,
     "min_bounty": 50,
     "max_bounty": 5000,
