@@ -9052,8 +9052,20 @@
     "targets": {
       "in_scope": [
         {
-          "target": "*.white.market",
+          "target": "white.market",
           "type": "web-application"
+        },
+        {
+          "target": "api.white.market",
+          "type": "api"
+        },
+        {
+          "target": "Android App",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "iOS App",
+          "type": "mobile-application-ios"
         }
       ],
       "out_of_scope": []
