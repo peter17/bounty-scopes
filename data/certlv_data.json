@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "101",
+    "name": "OffSeq Cybersecurity",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "radar.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "breach.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "mirage.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "pulse.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "veil.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "training.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "offseq.email",
+          "type": "web-application"
+        },
+        {
+          "target": "guard.report",
+          "type": "web-application"
+        },
+        {
+          "target": "feeds.offseq.com",
+          "type": "web-application"
+        },
+        {
+          "target": "https://github.com/offseq",
+          "type": "other"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "103",
+    "name": "Centrālā vēlēšanu komisija",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "cvk.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "sv2026audio.cvk.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "arhivs.cvk.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "105",
+    "name": "ANKRAVS INC. SIA - WinPreceWEB ERP",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "erp.ankravs.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "106",
+    "name": "Rīgas Austrumu klīniskā universitātes slimnīca",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.aslimnica.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.rakus.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "80.232.215.0/24",
+          "type": "ip-address"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "107",
+    "name": "Sadales tīkls",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "sadalestikls.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "e-st.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "datuplatforma.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "109",
+    "name": "Text2reach",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.text2reach.com",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "11",
+    "name": "Jūrmalas valstspilsētas pašvaldība",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "karte.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "karte-admin.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "karte-test.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "karte-admin-test.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "api.jurmala.lv",
+          "type": "api"
+        },
+        {
+          "target": "caurlaides.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://docs.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://dokumenti.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "jicrezervacijas.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "kemerupsk.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "makslasskola.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "futbolaskola.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "beachvolley.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "aspazijaspsk.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://www.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://epakalpojumi.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "hop.jurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "visitjurmala.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "87.246.161.51",
+          "type": "ip-address"
+        },
+        {
+          "target": "87.246.161.52",
+          "type": "ip-address"
+        },
+        {
+          "target": "87.246.161.0/24",
+          "type": "ip-address"
+        },
+        {
+          "target": "https://cloud.jpd.gov.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://jppmacibas.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://pp.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://www.jvg.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://www.kauguruvsk.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://www.majoruskola.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://mezmalasskola.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://muzikasskola.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://pilsetaspamatskola.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://pumpuruvsk.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://jss.jurmala.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://www.jurmalasteatris.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://jurmalasjauniesi.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "http://bjic.jurmala.lv/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "113",
+    "name": "Latvijas Universitātes Matemātikas un Informātikas institūts",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "sigmanet.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.lumii.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "117",
+    "name": "Latvijas Universitate",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "estudijas.lu.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "luis.lu.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.lu.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "119",
+    "name": "Kiberizlūkošanas un aizsardzības centrs",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "kiac.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "www.kiac.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.kiac.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "13",
+    "name": "Latvijas Banka",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "www.bank.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "www.naudasskola.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "www.e-monetas.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "18",
+    "name": "Liepājas valstspilsētas pašvaldība",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "liepaja.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "epakalpojumi.liepaja.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "liepajaskalendars.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "kalendars.liepaja.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "registrs.liepaja.edu.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.liepaja.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.liepaja.edu.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "23",
+    "name": "Ropažu pašvaldība",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "ropazi.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "ulbrokas-vsk.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "vangazuvsk.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "stopinuambulance.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "visitropazunovads.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "24",
+    "name": "Conexus",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "conexus.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "studenti.conexus.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.conexus.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "159.148.63.0/24",
+          "type": "ip-address"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "25",
+    "name": "NIC.LV",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "nic.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.nic.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "c.nic.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "n.nic.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "nu.nic.lv",
+          "type": "web-application"
+        }
+      ]
+    }
+  },
+  {
+    "id": "26",
+    "name": "VAS “Latvijas Pasts” WEB resursu ievainojamības",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "pastabalodis.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "manapastmarka.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "macibas.pasts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.pasts.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "manspasts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "expresspasts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "abone.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://www.manspasts.lv/lv/e-aicinajumi/auth/init",
+          "type": "web-application"
+        }
+      ]
+    }
+  },
+  {
+    "id": "29",
+    "name": "A/S Delfingroup WEB resursu ievainojamības",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.delfingroup.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.banknote.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.vizia.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "veikals.banknote.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "api.banknote.lv",
+          "type": "api"
+        },
+        {
+          "target": "api.vizia.lv",
+          "type": "api"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "30",
+    "name": "airBaltic WEB resursu ievainojamības",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.airbaltic.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.de",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.dk",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.ee",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.eu",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.fi",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.lt",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.se",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticblog.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticholidays.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltictravel.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticclub.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticclub.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.pins.co",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.pinsforme.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltictraining.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltictraining.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.pilotacademy.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.genavservices.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.balticcargocenter.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltic.mobi",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticmobi.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbalticpeople.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.planiesnft.com",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.airbaltictechnicalacademy.com",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "46",
+    "name": "Motify",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "motify.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "app.motify.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.motify.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "49",
+    "name": "“Attīstības finanšu institūcija Altum” AS",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "www.altum.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "mans.altum.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "zeme.altum.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "portals.altum.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "gauja-prod.altum.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "hipo.lv",
+          "type": "web-application"
+        }
+      ]
+    }
+  },
+  {
+    "id": "56",
+    "name": "Vidzemes slimnīca",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "vidzemesslimnica.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.vidzemesslimnica.lv",
+          "type": "wildcard"
+        },
+        {
+          "target": "195.211.158.192/28",
+          "type": "ip-address"
+        },
+        {
+          "target": "212.93.101.23/32",
+          "type": "ip-address"
+        },
+        {
+          "target": "195.211.158.213/30",
+          "type": "ip-address"
+        },
+        {
+          "target": "80.233.164.82/30",
+          "type": "ip-address"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "58",
+    "name": "Rīgas Tehniskā universitāte",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "mans.rtu.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "mans-api.rtu.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "62",
+    "name": "Rīgas meži",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "rigasmezi.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "izsoles.rigasmezi.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "hop.rigasmezi.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "7",
+    "name": "CERT.LV",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "esidross.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "*.cert.lv",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "74",
+    "name": "Valsts ieņēmumu dienests",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://eds.vid.gov.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://www.vid.gov.lv/lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "77",
+    "name": "VPC",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "vpc.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "eduroam.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "laife.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "dataverse.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "dv.dataverse.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "eosc.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "80",
+    "name": "Mintos Marketplace",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://www.mintos.com/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://mobile-api.mintos.com/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://help.mintos.com",
+          "type": "web-application"
+        },
+        {
+          "target": "https://jobs.mintos.com",
+          "type": "web-application"
+        },
+        {
+          "target": "https://blog.mintos.com",
+          "type": "web-application"
+        },
+        {
+          "target": "https://shop.mintos.com",
+          "type": "web-application"
+        }
+      ]
+    }
+  },
+  {
+    "id": "86",
+    "name": "Finanšu ministrija",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "atkrapies.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "esfondi.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "swiss-contribution.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "deminimis.fm.gov.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://sirus.fm.gov.lv",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "87",
+    "name": "LVRTC",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "eparaksts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "risinam.eparaksts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "devapp-demo.eparaksts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "developers.eparaksts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "www.lvrtc.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "reg.eparaksts.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=lv.eparaksts.mobile&hl=lv",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=lv.eparaksts.eidscan",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=lv.eparaksts.signer",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "https://www.eparaksts.lv/lv/lejupielades",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "88",
+    "name": "Jūrmalas slimnīca",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://www.jurmalasslimnica.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://jurmalasslimnica.lv/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "9",
+    "name": "ALL - CERT.LV Klientūras ievainojamības / LV resources",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "93",
+    "name": "Latvenergo",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "elektrumgroup.com",
+          "type": "web-application"
+        },
+        {
+          "target": "elektrum.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "fizmix.lv",
+          "type": "web-application"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=lv.latvenergo.elektrum",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "https://apps.apple.com/lv/app/elektrum-latvija/id1063297874",
+          "type": "mobile-application-ios"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=lv.elektrum.drive",
+          "type": "mobile-application-android"
+        },
+        {
+          "target": "https://apps.apple.com/lt/app/elektrum-drive/id1591100594",
+          "type": "mobile-application-ios"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
+    "id": "95",
+    "name": "NMPD",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://ppais.nmpd.gov.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://mans.nmpd.gov.lv/",
+          "type": "web-application"
+        },
+        {
+          "target": "https://hop.nmpd.gov.lv/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+]
