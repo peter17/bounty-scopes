@@ -199,6 +199,16 @@ def slugify(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
 
 
+_BARE_WILDCARD_RE = re.compile(r"^(?P<scheme>[a-z][a-z0-9+.-]*://)?\*(?=[a-z0-9])", re.I)
+
+
+def fix_wildcard(target: str) -> str:
+    """'*foo.com' -> '*.foo.com' (also 'https://*foo.com'); anything else is unchanged.
+
+    Some platforms write a wildcard without the dot; the reference format always has it."""
+    return _BARE_WILDCARD_RE.sub(lambda m: f"{m.group('scheme') or ''}*.", target.strip(), count=1)
+
+
 def parse_money(text: str | None) -> int | None:
     """'$1,000,000' -> 1000000; None if it cannot be parsed."""
     if not text:

@@ -150,3 +150,11 @@ def test_inline_out_of_scope_sentence_is_kept_as_text():
     i, o = split_scope_lines(["app.x.com", "The parental control is out of scope, as not hacker proof."])
     assert [e["target"] for e in i] == ["app.x.com"]
     assert [e["target"] for e in o] == ["The parental control is out of scope, as not hacker proof."]
+
+
+def test_fix_wildcard():
+    from scrapers.common import fix_wildcard
+    assert fix_wildcard("*airbaltic.com") == "*.airbaltic.com"
+    assert fix_wildcard("https://*foo.com/") == "https://*.foo.com/"
+    for unchanged in ("*.foo.com", "https://*.foo.com", "foo.com", "*", "a*b.com"):
+        assert fix_wildcard(unchanged) == unchanged

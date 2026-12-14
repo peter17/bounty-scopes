@@ -41,6 +41,8 @@ Types used: `web-application`, `wildcard`, `api`, `mobile-application`, `mobile-
 | Bugzero | `data/bugzero_data.json` | `bugzero.yml` | validated on a real run |
 | CrowdSwarm | `data/crowdswarm_data.json` | `crowdswarm.yml` | validated on a real run |
 | VulnScope | `data/vulnscope_data.json` | `vulnscope.yml` | validated on a real run |
+| VDP.DO | `data/vdpdo_data.json` | `vdpdo.yml` | validated on a real run |
+| CERT.LV CVD | `data/certlv_data.json` | `certlv.yml` | validated on a real run |
 
 ## Platforms not covered
 
@@ -128,6 +130,27 @@ There is no out-of-scope list; the markdown `description` is prose and is **not 
 programs publish test credentials there). The bounty is the min/max of the strictly positive
 `rewards[].amount` (programs paying in points have `null`). The API gives no currency: USD is
 **assumed** (`REWARD_CURRENCY` in `scrapers/vulnscope.py`, unconfirmed).
+
+### VDP.DO
+
+VDP.DO (`vdp.do`) is a server-rendered Next.js site: `/en/programs/` lists the open programs, and
+each program page carries its scope as JSON in the React Server Components payload
+(`self.__next_f.push(...)` scripts): `assets[]` (`identifier`, `type`: `web` / `api` / `other`,
+plus per-asset excluded sub-targets) and `outOfScope[]` (free text, kept as `other` unless it is a
+bare target). The description and rules are prose and are not read. The bounty is the min/max of
+the `US$` amounts in the rewards table (any other currency, such as `RD$`, gives `null`).
+
+### CERT.LV CVD
+
+The Latvian national CVD platform (`cvd.cert.lv`) is plain server-rendered HTML: `/programs?page=N`
+lists the programs (past the last page it serves the last page again, so the crawl stops on the
+first page with no new program), and `/programs/view/<id>` has a **structured** scope:
+`ul#scope_<1|0>_<1|2|3>` = in / out of scope × domains / IPs / other. The id is the numeric id from
+the URL. A program whose end date (`Programmas beigas`) is past gets `disabled: true`. These are
+VDPs: the bounty is always `null`. The description is prose and is not read.
+
+On both platforms, wildcards written without the dot (`*airbaltic.com`) are normalised to
+`*.airbaltic.com` (`fix_wildcard` in `scrapers/common.py`).
 
 ### CrowdSwarm
 
