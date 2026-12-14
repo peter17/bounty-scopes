@@ -1,0 +1,284 @@
+[
+  {
+    "id": "birdtur",
+    "name": "Birdtur",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "company.birdtur.com",
+          "type": "web-application"
+        },
+        {
+          "target": "birdtur.com",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Servicios de terceros (proveedores de correo, pasarelas de pago, hosting)",
+          "type": "other"
+        },
+        {
+          "target": "Entornos de producción con datos reales no listados en el alcance",
+          "type": "other"
+        }
+      ]
+    }
+  },
+  {
+    "id": "firmely",
+    "name": "Firmely",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.firmely.io",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Denegación de servicio (DoS o DDoS)",
+          "type": "other"
+        },
+        {
+          "target": "Ingeniería social y phishing",
+          "type": "other"
+        },
+        {
+          "target": "Pruebas físicas en las instalaciones",
+          "type": "other"
+        },
+        {
+          "target": "Servicios de terceros",
+          "type": "other"
+        },
+        {
+          "target": "Entornos de producción con datos reales no listados en el alcance",
+          "type": "other"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fundacion-enlata",
+    "name": "Fundacion Enlata",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://enlata.do",
+          "type": "web-application"
+        },
+        {
+          "target": "*.enlata.do",
+          "type": "wildcard"
+        },
+        {
+          "target": "https://iavanza.do",
+          "type": "web-application"
+        },
+        {
+          "target": "*.iavanza.do",
+          "type": "wildcard"
+        },
+        {
+          "target": "https://pitch4fun.com",
+          "type": "web-application"
+        },
+        {
+          "target": "*.pitch4fun.com",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Denegación de servicio (DoS o DDoS)",
+          "type": "other"
+        },
+        {
+          "target": "Ingeniería social y phishing",
+          "type": "other"
+        },
+        {
+          "target": "Pruebas físicas en las instalaciones",
+          "type": "other"
+        },
+        {
+          "target": "Servicios de terceros",
+          "type": "other"
+        },
+        {
+          "target": "Entornos de producción con datos reales no listados en el alcance",
+          "type": "other"
+        }
+      ]
+    }
+  },
+  {
+    "id": "numetria",
+    "name": "Numetria",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://ecf.numetria.com",
+          "type": "api"
+        },
+        {
+          "target": "https://app.numetria.com",
+          "type": "api"
+        },
+        {
+          "target": "http://numetria.com",
+          "type": "web-application"
+        },
+        {
+          "target": "medios.numetria.com",
+          "type": "other"
+        },
+        {
+          "target": "rsend.numetria.com",
+          "type": "api"
+        },
+        {
+          "target": "send.numetria.com",
+          "type": "api"
+        },
+        {
+          "target": "ecf-certecf.numetria.com",
+          "type": "api"
+        },
+        {
+          "target": "ecf-testecf.numetria.com",
+          "type": "api"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Favor tener precaución al realizar las pruebas, ya que actualmente no contamos con APIs de prueba; todas las APIs disponibles están en producción. Si identifican alguna vulnerabilidad, deberán documentarla y reportarla a través de la plataforma.",
+          "type": "other"
+        },
+        {
+          "target": "Ingeniería social y phishing",
+          "type": "other"
+        }
+      ]
+    }
+  },
+  {
+    "id": "redteamrd",
+    "name": "RedTeamRD",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "*.redteamrd.org",
+          "type": "wildcard"
+        },
+        {
+          "target": "*.hackconrd.org",
+          "type": "wildcard"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Denegación de servicio (DoS o DDoS)",
+          "type": "other"
+        },
+        {
+          "target": "Ingeniería social y phishing",
+          "type": "other"
+        },
+        {
+          "target": "Pruebas físicas en las instalaciones",
+          "type": "other"
+        },
+        {
+          "target": "Servicios de terceros",
+          "type": "other"
+        },
+        {
+          "target": "Entornos de producción con datos reales no listados en el alcance",
+          "type": "other"
+        },
+        {
+          "target": "Falta de límite de intentos sin impacto demostrado",
+          "type": "other"
+        },
+        {
+          "target": "Versiones de software sin una vulnerabilidad demostrada",
+          "type": "other"
+        },
+        {
+          "target": "Cabeceras de seguridad ausentes sin impacto demostrado",
+          "type": "other"
+        },
+        {
+          "target": "Clickjacking en páginas sin acciones sensibles",
+          "type": "other"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vdp-do",
+    "name": "VDP.do",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": 10,
+    "max_bounty": 160,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://*.vdp.do/",
+          "type": "wildcard"
+        },
+        {
+          "target": "https://vpd.do",
+          "type": "web-application"
+        },
+        {
+          "target": "https://api.vdp.do/",
+          "type": "api"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://ctf.vdp.do/",
+          "type": "web-application"
+        },
+        {
+          "target": "Servicios de terceros (proveedores de correo, pasarelas de pago, hosting).",
+          "type": "other"
+        },
+        {
+          "target": "Entornos de producción con datos reales no listados en el alcance.",
+          "type": "other"
+        }
+      ]
+    }
+  }
+]
