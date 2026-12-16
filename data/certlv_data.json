@@ -502,36 +502,6 @@
     }
   },
   {
-    "id": "24",
-    "name": "Conexus",
-    "public": true,
-    "disabled": false,
-    "managed": null,
-    "min_bounty": null,
-    "max_bounty": null,
-    "targets": {
-      "in_scope": [
-        {
-          "target": "conexus.lv",
-          "type": "web-application"
-        },
-        {
-          "target": "studenti.conexus.lv",
-          "type": "web-application"
-        },
-        {
-          "target": "*.conexus.lv",
-          "type": "wildcard"
-        },
-        {
-          "target": "159.148.63.0/24",
-          "type": "ip-address"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "25",
     "name": "NIC.LV",
     "public": true,
