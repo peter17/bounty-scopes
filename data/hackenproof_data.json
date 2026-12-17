@@ -5755,6 +5755,10 @@
         {
           "target": "https://naviprotocol.io",
           "type": "web-application"
+        },
+        {
+          "target": "https://app.naviprotocol.io",
+          "type": "web-application"
         }
       ],
       "out_of_scope": []
