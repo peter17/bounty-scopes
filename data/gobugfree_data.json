@@ -284,15 +284,15 @@
     "targets": {
       "in_scope": [
         {
+          "target": "*.gobugfree.com",
+          "type": "wildcard"
+        },
+        {
           "target": "*.gbf.dev",
           "type": "wildcard"
         },
         {
           "target": "*.gobugfree.io",
-          "type": "wildcard"
-        },
-        {
-          "target": "*.gobugfree.com",
           "type": "wildcard"
         }
       ],
