@@ -31,6 +31,24 @@
     }
   },
   {
+    "id": "advact-ag-vdp-yl-30w",
+    "name": "advact AG VDP",
+    "public": true,
+    "disabled": false,
+    "managed": null,
+    "min_bounty": null,
+    "max_bounty": null,
+    "targets": {
+      "in_scope": [
+        {
+          "target": "https://advact.ch/",
+          "type": "web-application"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "aequivalent-vdp-eqht2f0ueamoia",
     "name": "Aequivalent (Vulnerability Disclosure Program)",
     "public": true,
