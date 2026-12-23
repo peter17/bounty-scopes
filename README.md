@@ -202,6 +202,7 @@ error), `130` interrupted.
 ## Good citizenship
 
 * `robots.txt` is read and honoured; a platform that forbids automated access is not scraped.
+  If it cannot be read (403, 5xx, network error), a warning is logged and the run continues.
 * Identifiable User-Agent, 1 request/second, retries with backoff.
 * **Safety net**: if a run returns 0 programs or fewer than 50 % of the previous run, the
   existing file is not overwritten and the workflow fails (visible in the Actions tab).

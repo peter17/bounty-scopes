@@ -145,15 +145,22 @@ class Fetcher:
     def _load_robots(self) -> None:
         url = f"{self.base_url}/robots.txt"
         log.debug("Fetching %s", url)
-        resp = self.session.get(url, timeout=self.timeout)
+        # Only rules we can actually read are binding: an unreachable robots.txt declares
+        # nothing, so it must not stop the run (the pages themselves may still fail).
+        try:
+            resp = self.session.get(url, timeout=self.timeout)
+        except requests.RequestException as exc:
+            self.robots.parse([])
+            log.warning("robots.txt is not accessible (%s): no restrictions assumed", exc)
+            return
         if resp.status_code == 200:
             self.robots.parse(resp.text.splitlines())
             log.debug("robots.txt loaded (%d bytes)", len(resp.content))
-        elif resp.status_code in (401, 403):
-            raise RobotsDisallowed(f"robots.txt is not accessible ({resp.status_code})")
-        else:  # 404 and the like: no restrictions declared
+        else:
             self.robots.parse([])
-            log.debug("robots.txt returned %s: no restrictions assumed", resp.status_code)
+            # 404/410 simply mean "no robots.txt"; anything else is worth a warning.
+            level = logging.DEBUG if resp.status_code in (404, 410) else logging.WARNING
+            log.log(level, "robots.txt returned %s: no restrictions assumed", resp.status_code)
 
     def _request(self, method: str, url: str, headers: dict | None = None, json_body=None) -> requests.Response:
         if self.respect_robots and not self.robots.can_fetch(USER_AGENT, url):

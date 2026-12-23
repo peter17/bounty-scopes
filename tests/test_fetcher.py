@@ -81,6 +81,23 @@ def test_robots_disallow_is_respected(server):
         f.get(f"{server}/private")
 
 
+@pytest.mark.parametrize("status", [401, 403, 404, 503])
+def test_unavailable_robots_is_not_blocking(server, monkeypatch, caplog, status):
+    original = Handler.do_GET
+
+    def do_GET(self):
+        if self.path == "/robots.txt":
+            self._send(status)
+        else:
+            original(self)
+
+    monkeypatch.setattr(Handler, "do_GET", do_GET)
+    with caplog.at_level(logging.WARNING, logger="scrapers"):
+        f = common.Fetcher(server, delay=0, backoff=0)
+    assert f.get(f"{server}/ok") == "hello"
+    assert ("no restrictions assumed" in caplog.text) == (status != 404)
+
+
 def test_respect_robots_false_is_explicit_opt_out(server):
     f = common.Fetcher(server, delay=0, backoff=0, respect_robots=False)
     assert f.get(f"{server}/private") is not None  # would raise RobotsDisallowed by default
