@@ -43,9 +43,30 @@
         {
           "target": "https://advact.ch/",
           "type": "web-application"
+        },
+        {
+          "target": "*.advact.ch",
+          "type": "wildcard"
+        },
+        {
+          "target": "advact AG website, including all subdomains (*.advact.ch).",
+          "type": "other"
+        },
+        {
+          "target": "https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement",
+          "type": "web-application"
+        },
+        {
+          "target": "Hosted on Microsoft Azure. Testing is allowed without prior notification, but only in compliance with the Microsoft Security Testing Rules of Engagement: https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement",
+          "type": "other"
         }
       ],
-      "out_of_scope": []
+      "out_of_scope": [
+        {
+          "target": "the Microsoft Azure platform itself (underlying infrastructure, shared services, management interfaces) and resources of other Azure customers.",
+          "type": "other"
+        }
+      ]
     }
   },
   {
