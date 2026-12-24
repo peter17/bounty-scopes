@@ -101,7 +101,7 @@
     "disabled": false,
     "managed": null,
     "min_bounty": 0,
-    "max_bounty": 500,
+    "max_bounty": 600,
     "targets": {
       "in_scope": [
         {
@@ -145,7 +145,7 @@
           "type": "web-application"
         },
         {
-          "target": "kurodyne.supabase.co, gyltbaeuaqxhmcyevlbc.supabase.co, and gyltbaeuaqxhmcyevlbc.storage.supabase.co: Kurodyne's Supabase project at each of its hostnames, with its access policies, database functions, Edge Functions, Auth configuration, and Storage rules",
+          "target": "kurodyne.supabase.co, gyltbaeuaqxhmcyevlbc.supabase.co, and gyltbaeuaqxhmcyevlbc.storage.supabase.co: Kurodyne's Supabase project at each of its hostnames, with its access policies, database functions, Auth configuration, and Storage rules",
           "type": "other"
         }
       ],
@@ -163,7 +163,7 @@
           "type": "other"
         },
         {
-          "target": "Products sold on Kurodyne, and sellers' own websites and software",
+          "target": "Products listed on Kurodyne, except our own Digital Product Review, and sellers' own websites and software",
           "type": "other"
         }
       ]
