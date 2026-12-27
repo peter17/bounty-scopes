@@ -151,7 +151,7 @@
       ],
       "out_of_scope": [
         {
-          "target": "www.kurodyne.com and kurodyne-d4tc3.ondigitalocean.app: Redirect-only hosts that forward to kurodyne.com, except a bypass that reaches the application or bypasses edge controls",
+          "target": "www.kurodyne.com, signin.kurodyne.com, and kurodyne-d4tc3.ondigitalocean.app: Redirect-only hosts that forward to kurodyne.com, except a bypass that reaches the application or bypasses edge controls",
           "type": "other"
         },
         {
