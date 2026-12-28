@@ -107,66 +107,9 @@
         {
           "target": "https://kurodyne.com",
           "type": "web-application"
-        },
-        {
-          "target": "kurodyne.com",
-          "type": "web-application"
-        },
-        {
-          "target": "kurodyne.com: The web app, its APIs and OAuth endpoints, and image transformation routes",
-          "type": "other"
-        },
-        {
-          "target": "mcp.kurodyne.com",
-          "type": "web-application"
-        },
-        {
-          "target": "mcp.kurodyne.com: The Catalog, Seller Console, and Admin MCP servers",
-          "type": "other"
-        },
-        {
-          "target": "mta-sts.kurodyne.com",
-          "type": "web-application"
-        },
-        {
-          "target": "mta-sts.kurodyne.com: The MTA-STS policy that mail servers fetch before delivering mail to kurodyne.com",
-          "type": "other"
-        },
-        {
-          "target": "kurodyne.supabase.co",
-          "type": "web-application"
-        },
-        {
-          "target": "gyltbaeuaqxhmcyevlbc.supabase.co",
-          "type": "web-application"
-        },
-        {
-          "target": "gyltbaeuaqxhmcyevlbc.storage.supabase.co",
-          "type": "web-application"
-        },
-        {
-          "target": "kurodyne.supabase.co, gyltbaeuaqxhmcyevlbc.supabase.co, and gyltbaeuaqxhmcyevlbc.storage.supabase.co: Kurodyne's Supabase project at each of its hostnames, with its access policies, database functions, Auth configuration, and Storage rules",
-          "type": "other"
         }
       ],
-      "out_of_scope": [
-        {
-          "target": "www.kurodyne.com, signin.kurodyne.com, and kurodyne-d4tc3.ondigitalocean.app: Redirect-only hosts that forward to kurodyne.com, except a bypass that reaches the application or bypasses edge controls",
-          "type": "other"
-        },
-        {
-          "target": "status.kurodyne.com, bounce.kurodyne.com, cf-bounce.kurodyne.com, and merch.kurodyne.com with its subdomains, except subdomain takeover through Kurodyne's DNS records",
-          "type": "other"
-        },
-        {
-          "target": "Third-party platforms, such as Stripe, Supabase, Cloudflare, DigitalOcean, Google, and AI providers, except Kurodyne's configuration of them",
-          "type": "other"
-        },
-        {
-          "target": "Products listed on Kurodyne, except our own Digital Product Review, and sellers' own websites and software",
-          "type": "other"
-        }
-      ]
+      "out_of_scope": []
     }
   },
   {
