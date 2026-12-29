@@ -200,7 +200,12 @@
           "type": "smart-contract"
         }
       ],
-      "out_of_scope": []
+      "out_of_scope": [
+        {
+          "target": "https://github.com/1inch/limit-order-protocol/blob/main/contracts/extensions/RangeAmountCalculator.sol",
+          "type": "web-application"
+        }
+      ]
     }
   },
   {
