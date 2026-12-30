@@ -38,7 +38,64 @@
           "type": "mobile-application-ios"
         }
       ],
-      "out_of_scope": []
+      "out_of_scope": [
+        {
+          "target": "https://git.cystack.org/platform/id",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/dash",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/file-labelling",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/backup",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/gateway",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/dash-api",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/platform-go",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/helper/livechat",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/agent-android-lite",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/agent-ios",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/parent-app",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/brand/homesafe",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/agent-android",
+          "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/agent",
+          "type": "source-code"
+        }
+      ]
     }
   },
   {
