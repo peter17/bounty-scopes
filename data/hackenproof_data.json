@@ -2221,7 +2221,12 @@
           "type": "web-application"
         }
       ],
-      "out_of_scope": []
+      "out_of_scope": [
+        {
+          "target": "https://deepbook.cetus.zone",
+          "type": "web-application"
+        }
+      ]
     }
   },
   {
