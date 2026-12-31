@@ -190,24 +190,6 @@
     }
   },
   {
-    "id": "calenso-vdp",
-    "name": "Calenso (Vulnerability Disclosure Program)",
-    "public": true,
-    "disabled": false,
-    "managed": null,
-    "min_bounty": null,
-    "max_bounty": null,
-    "targets": {
-      "in_scope": [
-        {
-          "target": "*.calenso.com",
-          "type": "wildcard"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
     "id": "cyberunity-vdp",
     "name": "Cyberunity (Vulnerability Disclosure Program)",
     "public": true,
