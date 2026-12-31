@@ -94,6 +94,14 @@
         {
           "target": "https://git.cystack.org/endpoint/agent",
           "type": "source-code"
+        },
+        {
+          "target": "https://git.cystack.org/whitehub/api",
+          "type": "web-application"
+        },
+        {
+          "target": "https://git.cystack.org/whitehub/web",
+          "type": "web-application"
         }
       ]
     }
