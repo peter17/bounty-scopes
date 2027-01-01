@@ -45,14 +45,6 @@
           "type": "web-application"
         },
         {
-          "target": "*.advact.ch",
-          "type": "wildcard"
-        },
-        {
-          "target": "advact AG website, including all subdomains (*.advact.ch).",
-          "type": "other"
-        },
-        {
           "target": "https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement",
           "type": "web-application"
         },
